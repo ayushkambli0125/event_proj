@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gaaj Events</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="loginpage.html" class="book-btn" class="active"></a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+  <div class="login-box">
+    <h2>Login</h2>
+
+    <form method="POST" action="php/login.php">
+      <!-- Role -->
+      <label for="role">Select Login Type</label>
+      <select name="role" id="role" required>
+        <option value="">-- Select Your Role --</option>
+        <option value="admin">Admin Login</option>
+        <option value="employee">Employee Login</option>
+        <option value="user">User Login</option>
+      </select>
+
+      <!-- Email + Password -->
+      <input type="text" name="email" placeholder="Mobile No / Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+
+      <a href="#" class="forgot">Forgot password?</a>
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="signup-text"><strong> New to Gaaj Events? </strong> <a href="register.html">Sign Up</a></p>
+  </div>
+
+</body>
+</html>
+
